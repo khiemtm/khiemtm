@@ -23,7 +23,7 @@ I build **full-stack web platforms**, **applied AI / RAG systems**, **interactiv
 | **HCMUE Management System** | Unified full-stack platform (Web, Mobile, Desktop, CLI & NFC/RFID bridge) for student management, attendance tracking, volunteer activities, and room booking. | [Source](https://github.com/khiemtm/hcmue-management-system) |
 | **FIT HCMUE Docs** | Vietnamese course materials, VitePress documentation hub, and 148-course archive for FIT HCMUE (3 majors × 8 semesters, build-time MathJax SVG, Playwright CI). | [Source](https://github.com/khiemtm/fit-hcmue-docs) · [Live](https://khiemtm.github.io/fit-hcmue-docs/) |
 | **Học tốt Ngữ Văn** | Digital reading portfolio and academic writing platform for high school Literature (KHKT 2026–2027), built with Next.js & TypeScript. *(Private repo)* | [Live](https://htnv.vercel.app) |
-| **STEM Simulation Portal** | Offline-first bilingual (VI/EN) hub featuring **120 interactive PhET STEM & Mathematics simulations** runnable from PC, USB, or school LAN. | [Source](https://github.com/khiemtm/thcsvt-stem-education) · [Live](https://khiemtm.github.io/thcsvt-stem-education/) |
+| **STEM Simulation Portal** | Offline-first bilingual (VI/EN) hub featuring **120 interactive PhET STEM & Mathematics simulations** runnable from PC, USB, or school LAN. *(Private repo)* | [Live](https://khiemtm.github.io/thcsvt-stem-education/) |
 | **Online Exam Platform** | Full-stack monorepo (`thi.tmkhiem.id.vn`) supporting V-SAT, HSA, and mock exam practice with automated grading & analytics. *(Private repo)* | [Live](https://thi.tmkhiem.id.vn) |
 
 ### AI, Simulation & IoT
