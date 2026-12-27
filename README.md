@@ -1,162 +1,121 @@
-# Minh Khiem, Truong
+# Truong Minh Khiem
 
-**Remy / RemyVN** · Ho Chi Minh City, Vietnam
+**`khiemtm` (Remy / RemyVN)** · Ho Chi Minh City, Vietnam
 
 [Website](https://tmkhiem.id.vn) · [Codeforces](https://codeforces.com/profile/RemyVN) · [VNOJ](https://oj.vnoi.info/user/remyvnkhiemtruong) · [Email](mailto:truongminhkhiemvta@gmail.com) · [Русский](#russian)
 
-## About / Обо мне
+---
 
-**English**
+## About
 
-I'm an Information Technology student at Ho Chi Minh City University of Education (HCMUE) and train for ICPC with `HCMUE.cpp`. I use C++ for competitive programming and Python and JavaScript for software projects. My work includes educational software, retrieval-augmented generation (RAG), embedded systems and document automation.
+Information Technology student at **Ho Chi Minh City University of Education (HCMUE)** (`52.01.CNTT.B`) and competitive programmer training for ICPC with **`HCMUE.cpp`**.
 
-**Русский**
+I build **full-stack web platforms**, **applied AI / RAG systems**, **interactive 2D/3D simulations**, and **embedded IoT prototypes** using TypeScript, C++, Python, and Node.js.
 
-Я изучаю информационные технологии в Педагогическом университете Хошимина (HCMUE) и готовлюсь к ICPC в составе команды `HCMUE.cpp`. Для спортивного программирования использую C++, а для прикладных проектов — Python и JavaScript. Занимаюсь разработкой образовательного ПО, систем на основе RAG, встраиваемых систем и инструментов автоматизации обработки документов.
+---
 
-## Education
+## Featured Projects
 
-- **2026–present:** Ho Chi Minh City University of Education, Faculty of Information Technology — class 52.01.CNTT.B.
-- **2023–2026:** Vo Van Kiet High School, Phuoc Long, Ca Mau.
+### Software Platforms & EdTech
 
-## Projects
+| Project | Highlights | Links |
+| :--- | :--- | :--- |
+| **HCMUE Management System** | Unified full-stack platform (Web, Mobile, Desktop, CLI & NFC/RFID bridge) for student management, attendance tracking, volunteer activities, and room booking. | [Source](https://github.com/khiemtm/hcmue-management-system) |
+| **FIT HCMUE Docs** | Vietnamese course materials, VitePress documentation hub, and 148-course archive for FIT HCMUE (3 majors × 8 semesters, build-time MathJax SVG, Playwright CI). | [Source](https://github.com/khiemtm/fit-hcmue-docs) · [Live](https://khiemtm.github.io/fit-hcmue-docs/) |
+| **Học tốt Ngữ Văn** | Digital reading portfolio and academic writing platform for high school Literature (KHKT 2026–2027), built with Next.js & TypeScript. | [Source](https://github.com/khiemtm/hoc-tot-ngu-van) · [Live](https://htnv.vercel.app) |
+| **STEM Simulation Portal** | Offline-first bilingual (VI/EN) hub featuring **120 interactive PhET STEM & Mathematics simulations** runnable from PC, USB, or school LAN. | [Source](https://github.com/khiemtm/thcsvt-stem-education) · [Live](https://khiemtm.github.io/thcsvt-stem-education/) |
+| **Online Exam Platform** | Full-stack monorepo (`thi.tmkhiem.id.vn`) supporting V-SAT, HSA, and mock exam practice with automated grading & analytics. *(Private repo)* | [Live](https://thi.tmkhiem.id.vn) |
 
-### RAG for local education
+### AI, Simulation & IoT
 
-A research project on a web-based system for teaching and studying local education using digitised materials from Ca Mau and Bac Lieu.
-
-The retrieval pipeline checks semantic relevance, grade-level suitability and source reliability before generating an answer. If the retrieved material is insufficient, it reformulates the query or adjusts retrieval. In our reported evaluation, approximately 92% of answers were correct and complete, compared with 76% for the conventional RAG baseline.
-
-The project received first prize at the 2026 Mekong Delta STEM Education Day and second prize at the Ca Mau provincial science and engineering fair.
-
-[Project coverage — Giáo dục & Thời đại](https://giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-post774975.html)
-
-### VVK STEM Portal
-
-An offline-first website with 120 interactive STEM and mathematics simulations in Vietnamese and English. It includes search, subject and grade filters, presentation modes, bookmarks and recently opened simulations. It can run from a computer, USB drive or school LAN without internet access.
-
-[Source code](https://github.com/remyvnkhiemtruong/vvk-stem-portal) · [Live site](https://remyvnkhiemtruong.github.io/vvk-stem-portal/)
-
-### Electric bicycle monitoring
-
-An ESP32-based prototype that monitors speed, detects overspeed events and possible crashes, and sends location alerts through Telegram. The hardware includes a NEO-M8N GNSS receiver, MPU6050 IMU and A7680C cellular module. A Blynk dashboard provides remote monitoring.
-
-### Other work
-
-| Project | Description |
-| --- | --- |
-| Smart irrigation | ESP32-based soil and environmental monitoring, automatic and manual irrigation, configurable thresholds and a Blynk dashboard. |
-| Flood monitoring | Research into environmental sensing, time-series analysis and machine-learning-assisted risk assessment. |
-| PDF-to-Word reconstruction | Desktop application concept using Python, PyQt5, Gemini API, PyMuPDF and OCR to reconstruct text, tables, images and formulas in editable Word documents. |
-| Document automation | Python utilities for batch conversion, classification, scan detection, renaming, resumable processing and cloud synchronisation. |
-| Examination results | Web-based lookup and statistics for more than 600 candidates, including score distributions, rankings and school-level analysis. |
-| Raspberry Pi / edge AI | Raspberry Pi 5 experiments with camera input, Linux, YOLO traffic-sign recognition, GPS and mobile networking. |
-
-## Competitive programming
-
-- Codeforces: [RemyVN](https://codeforces.com/profile/RemyVN)
-- VNOJ: [remyvnkhiemtruong](https://oj.vnoi.info/user/remyvnkhiemtruong)
-- ICPC team: `HCMUE.cpp`
-- Practice: graph algorithms, dynamic programming, greedy algorithms, trees, range-query structures, number theory and combinatorics.
-
-## Tools and technologies
-
-| Area | Tools |
-| --- | --- |
-| Languages | C++, Python, JavaScript, HTML/CSS |
-| Web | Node.js, REST APIs, Firebase, Vite |
-| AI and computer vision | RAG, vector search, YOLO |
-| Embedded systems | ESP32, Raspberry Pi, GNSS, IMU, 4G, Blynk |
-| Document processing | PyMuPDF, pdf2image, python-docx, OCR, LaTeX |
-| Development and deployment | Git, GitHub, Docker, Nginx, Google Cloud, Vercel, Cloudflare |
-
-## Awards and competitions
-
-**2025–2026**
-
-- First Prize — Mekong Delta STEM Education Day, “Creative for the Community”.
-- Second Prize — Ca Mau Provincial Science and Engineering Fair for High School Students.
-- Selected to represent Ca Mau at the National Science and Engineering Fair (ViSEF 2026), Hanoi.
-
-**2024–2025**
-
-- Second Prize — Provincial Grade 12 Excellent Student Examination in Informatics.
-- Selected for the provincial team for the National Excellent Student Examination in Informatics.
-- Promising Project Award — National Science and Engineering Fair (ViSEF), Ho Chi Minh City.
-- Third Prize — Bac Lieu Provincial Science and Engineering Fair.
-- Third Prize — Bac Lieu Provincial Youth Innovation Contest.
-
-**2023–2024**
-
-- Third Prize — Provincial Excellent Student Examination in Informatics.
-- Participant — 26th Bac Lieu Provincial Youth Informatics Contest.
+| Project | Highlights | Links |
+| :--- | :--- | :--- |
+| **Port Traffic Simulator** | Single-screen 2D/3D maritime port simulator (React, TypeScript, SVG, Three.js) with hull-polygon collision detection, grounding risk analysis, and virtual ESP32 sensors. | [Source](https://github.com/khiemtm/port-traffic-simulator) · [Live](https://khiemtm.github.io/port-traffic-simulator/) |
+| **Shrimp Smart Ca Mau** | IoT & computer vision web system (Node.js, WebSocket, OpenCV.js, TensorFlow.js MobileNet v2) for automated shrimp grading and cold-chain preservation. | [Source](https://github.com/khiemtm/shrimp-smart-camau) |
+| **Shrimp Sort 3D Simulator** | Interactive 3D virtual operation simulator for AI shrimp sorting machinery with GPS O2/FAO ice transport prediction. | [Source](https://github.com/khiemtm/shrimp-sort-simulator) · [Live](https://khiemtm.github.io/shrimp-sort-simulator/) |
+| **RAG for Local Education** | Adaptive RAG system for Ca Mau & Bac Lieu local studies with semantic relevance, grade-level, and source-reliability verification (~92% accuracy vs. 76% baseline). **1st Prize** Mekong Delta STEM Day 2026 & **2nd Prize** Ca Mau Science Fair. | [Press](https://giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-post774975.html) |
 
 <details>
-<summary>Earlier competitions (2016–2023)</summary>
+<summary>Other tools & hardware experiments</summary>
 
-- **2022–2023:** First Prize, school-level Internet Olympiads of English (IOE); Third Prize, Phuoc Long District Youth Informatics Contest; honorable mentions in provincial/district IOE, district Geography, Science and Engineering, and Youth Innovation competitions.
-- **2020–2022:** First Prize (2021) and Honorable Mention (2022), Phuoc Long District Youth Informatics Contest; participant in the 23rd and 24th Provincial Youth Informatics Contests.
-- **2016–2019:** First Prizes in school-level English and Mathematics internet competitions; Third Prizes in district-level English and Mathematics internet competitions; honorable mentions in district Youth Informatics competitions.
+- **[HCMUE Timetable Planner](https://github.com/khiemtm/hcmue-timetable)** ([Live](https://khiemtm.github.io/hcmue-timetable/)) — Static client-side timetable solver & course scheduler for HCMUE students.
+- **[Competitive Programming](https://github.com/khiemtm/competitive-programming)** — C++ solutions, 28TECH notes, and stress-testing / testcase generator templates.
+- **[QR Copy](https://github.com/khiemtm/copy-qr-code)** ([Live](https://khiemtm.github.io/copy-qr-code/)) — Mobile-first PWA to scan and re-render crisp full-screen QR codes.
+- **[React Vite Starter](https://github.com/khiemtm/react-vite-starter)** — Modular React 18 + Vite 6 + Tailwind CSS template repository.
+- **Electric Bicycle Safety Monitor** — ESP32 prototype (NEO-M8N GNSS, MPU6050 IMU, A7680C 4G) for overspeed/crash detection with Telegram alerts & Blynk dashboard.
+- **Smart Irrigation & Flood Monitoring** — ESP32 environmental sensing prototypes and ML-assisted risk analysis.
+- **Document Automation & PDF-to-Word** — Python utilities (`PyMuPDF`, `python-docx`, OCR, Gemini API) for batch classification, conversion, and formula reconstruction.
 
 </details>
 
-## Press
+---
 
-Original reports and public mentions:
+## Competitive Programming
 
-- 25 Apr 2026 — Giáo dục & Thời đại: [AI hỗ trợ dạy học từ sáng kiến học sinh](https://giaoducthoidai.vn/ai-ho-tro-day-hoc-tu-sang-kien-hoc-sinh-post775382.html)
-- 21 Apr 2026 — Giáo dục & Thời đại: [Học sinh thiết kế hệ thống hỗ trợ dạy và học Giáo dục địa phương trên AI và RAG](https://giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-post774975.html)
-- 22 Dec 2025 — Báo Cà Mau: [Từ phòng học STEM đến ước mơ nghề nghiệp cho học sinh](https://baocamau.vn/tu-phong-hoc-stem-den-uoc-mo-nghe-nghiep-cho-hoc-sinh-a124855.html)
-- 18 Dec 2025 — Báo Cà Mau: [Petrovietnam đồng hành cùng giáo dục STEM tại Cà Mau](https://baocamau.vn/petrovietnam-dong-hanh-cung-giao-duc-stem-tai-ca-mau-a124758.html)
-- 18 Dec 2025 — Báo Cà Mau: [Phòng học STEM - Cú hích đổi mới ở Trường THPT Võ Văn Kiệt](https://baocamau.vn/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet-a124755.html)
-- 2025 — 28Tech: [Thành tích học viên tại 28Tech năm 2025](https://blog.28tech.com.vn/thanh-tich-hoc-vien-tai-28tech-nam-2025)
+- **ICPC Team:** `HCMUE.cpp`
+- **Profiles:** [Codeforces (`RemyVN`)](https://codeforces.com/profile/RemyVN) · [VNOJ (`remyvnkhiemtruong`)](https://oj.vnoi.info/user/remyvnkhiemtruong)
+- **Archive:** [`khiemtm/competitive-programming`](https://github.com/khiemtm/competitive-programming) — Graphs, DP, Trees, Segment Trees / Fenwick, Number Theory & Combinatorics.
+
+---
+
+## Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | C++, TypeScript, JavaScript, Python, HTML/CSS |
+| **Web & Full-stack** | React, Next.js, Angular, Vue / VitePress, Node.js, Express, Tailwind CSS, PostgreSQL |
+| **AI & Computer Vision** | RAG, Vector Search, YOLO, OpenCV.js, TensorFlow.js |
+| **Embedded & IoT** | ESP32, Raspberry Pi 5, NFC/RFID, GNSS, IMU, 4G, WebSocket, Blynk |
+| **DevOps & Tools** | Git, GitHub Actions, Docker, Nginx, Vite, Playwright, Vercel, Cloudflare |
+
+---
+
+## Awards & Press
+
+**Selected Honors (2024–2026)**
+- **2026:** First Prize — Mekong Delta STEM Education Day (*Creative for the Community*); Second Prize — Ca Mau Provincial Science & Engineering Fair; National ViSEF 2026 Representative (Hanoi).
+- **2025:** Second Prize — Provincial Grade 12 Olympiad in Informatics (National Team Selection); Promising Project Award — National ViSEF (Ho Chi Minh City); Third Prizes — Bac Lieu Provincial Science & Engineering Fair and Youth Innovation Contest.
+- **2024:** Third Prize — Provincial Olympiad in Informatics.
+
+**Press Coverage**
+- *Giáo dục & Thời đại*: [AI hỗ trợ dạy học từ sáng kiến học sinh](https://giaoducthoidai.vn/ai-ho-tro-day-hoc-tu-sang-kien-hoc-sinh-post775382.html) · [Hệ thống hỗ trợ dạy và học Giáo dục địa phương trên AI và RAG](https://giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-post774975.html)
+- *Báo Cà Mau*: [Từ phòng học STEM đến ước mơ nghề nghiệp](https://baocamau.vn/tu-phong-hoc-stem-den-uoc-mo-nghe-nghiep-cho-hoc-sinh-a124855.html) · [Phòng học STEM ở Trường THPT Võ Văn Kiệt](https://baocamau.vn/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet-a124755.html)
+- *28Tech*: [Thành tích học viên tại 28Tech năm 2025](https://blog.28tech.com.vn/thanh-tich-hoc-vien-tai-28tech-nam-2025)
 
 <details>
-<summary>Republications and translations</summary>
+<summary>Earlier competitions (2016–2023) & republications</summary>
 
-- [Giáo dục Thủ đô — RAG project](https://giaoducthudo.giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-211140.html)
-- [Báo Mới — RAG project](https://baomoi.com/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-c54986084.epi)
-- [Vietnam.vn — STEM and career aspirations](https://www.vietnam.vn/tu-phong-hoc-stem-den-uoc-mo-nghe-nghiep-cho-hoc-sinh)
-- [Vietnam.vn — Petrovietnam and STEM education](https://www.vietnam.vn/petrovietnam-dong-hanh-cung-giao-duc-stem-tai-ca-mau)
-- [Vietnam.vn — STEM classroom (Vietnamese)](https://www.vietnam.vn/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
-- [English edition](https://www.vietnam.vn/en/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
-- [Danish edition](https://www.vietnam.vn/da/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
-- [Dutch edition](https://www.vietnam.vn/nl/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
-- [Norwegian edition](https://www.vietnam.vn/no/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
+- **2020–2023:** First Prize, School-level IOE; First Prize (2021), Third Prize (2023) & Honorable Mention (2022), Phuoc Long District Youth Informatics Contest; participant in the 23rd, 24th, and 26th Provincial Youth Informatics Contests.
+- **2016–2019:** First Prizes (school-level) and Third Prizes (district-level) in English & Mathematics internet olympiads.
+- **Republications:** [Giáo dục Thủ đô](https://giaoducthudo.giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-211140.html) · [Báo Mới](https://baomoi.com/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-c54986084.epi) · [Vietnam.vn (VI)](https://www.vietnam.vn/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet) · [Vietnam.vn (EN)](https://www.vietnam.vn/en/phong-hoc-stem-cu-hich-doi-moi-o-truong-thpt-vo-van-kiet)
 
 </details>
 
-## Contact
-
-[tmkhiem.id.vn](https://tmkhiem.id.vn) · [GitHub](https://github.com/remyvnkhiemtruong) · [Facebook](https://www.facebook.com/remyvn.khiemtruong) · [truongminhkhiemvta@gmail.com](mailto:truongminhkhiemvta@gmail.com)
+---
 
 <a id="russian"></a>
 
 <details>
-<summary>Русский — проекты, достижения и ссылки</summary>
+<summary>Русский — краткое резюме</summary>
 
-### Образование
+### Обо мне
 
-- **С 2026 года:** Педагогический университет Хошимина (HCMUE), факультет информационных технологий, группа 52.01.CNTT.B.
-- **2023–2026:** школа Vo Van Kiet High School (Фыоклонг, Камау).
+Студент факультета информационных технологий **Педагогического университета Хошимина (HCMUE)** (группа `52.01.CNTT.B`), участник команды ICPC **`HCMUE.cpp`**. Разрабатываю веб-платформы, образовательное ПО, системы на основе RAG, 2D/3D-симуляторы и встраиваемые IoT-устройства (C++, TypeScript, Python, Node.js).
 
-### Проекты
+### Основные проекты
 
-- **RAG для краеведческого образования.** Исследовательский проект по разработке веб-системы на основе учебных материалов Камау и Бакльеу. Поиск учитывает релевантность, класс ученика и надёжность источника. По результатам нашего тестирования доля правильных и полных ответов составила около 92% против 76% у обычной RAG-системы.
-- **VVK STEM Portal.** Офлайн-портал со 120 интерактивными симуляциями по STEM и математике на вьетнамском и английском языках. [Код](https://github.com/remyvnkhiemtruong/vvk-stem-portal) · [Сайт](https://remyvnkhiemtruong.github.io/vvk-stem-portal/).
-- **Мониторинг электровелосипеда.** Прототип на ESP32 с GNSS, IMU и 4G для контроля скорости и отправки уведомлений о возможных авариях.
-- **Другие работы:** автоматизация полива, исследование мониторинга наводнений, концепция преобразования PDF в Word, автоматизация обработки документов, веб-система результатов экзаменов для более чем 600 участников, эксперименты с Raspberry Pi и YOLO.
+- **[HCMUE Management System](https://github.com/khiemtm/hcmue-management-system)** — полнофункциональная система управления студентами, посещаемостью по NFC/RFID и бронированием аудиторий.
+- **[FIT HCMUE Docs](https://github.com/khiemtm/fit-hcmue-docs)** — образовательный портал на VitePress и архив учебных материалов по 148 дисциплинам FIT HCMUE.
+- **[Port Traffic Simulator](https://github.com/khiemtm/port-traffic-simulator)** — интерактивный 2D/3D-симулятор портового трафика (React, Three.js, виртуальные датчики ESP32).
+- **[Shrimp Smart Ca Mau](https://github.com/khiemtm/shrimp-smart-camau)** & **[3D Simulator](https://github.com/khiemtm/shrimp-sort-simulator)** — IoT-система и 3D-симулятор сортировки креветок с компьютерным зрением (OpenCV.js, TensorFlow.js, YOLO).
+- **RAG для краеведческого образования** — система адаптивного поиска по учебным материалам Камау и Бакльеу (~92% точных ответов против 76% у базового RAG; 1-е место на Дне STEM-образования дельты Меконга 2026).
 
-### Достижения
+### Контакты
 
-- **2025–2026:** первая премия Дня STEM-образования дельты Меконга; вторая премия провинциального научно-технического конкурса Камау; отбор на национальный конкурс ViSEF 2026.
-- **2024–2025:** вторая премия провинциальной олимпиады по информатике для 12-х классов; отбор в сборную провинции на национальную олимпиаду; Promising Project Award на ViSEF; третьи премии провинциальных конкурсов научно-технических проектов и молодёжных инноваций в Бакльеу.
-- **2023–2024:** третья премия провинциальной олимпиады по информатике; участие в 26-м провинциальном конкурсе юных информатиков.
-
-### Ссылки
-
-[Codeforces](https://codeforces.com/profile/RemyVN) · [VNOJ](https://oj.vnoi.info/user/remyvnkhiemtruong) · [Сайт](https://tmkhiem.id.vn) · [Электронная почта](mailto:truongminhkhiemvta@gmail.com)
-
-Полный список проектов, наград и публикаций приведён в английской версии выше.
+[tmkhiem.id.vn](https://tmkhiem.id.vn) · [Codeforces](https://codeforces.com/profile/RemyVN) · [VNOJ](https://oj.vnoi.info/user/remyvnkhiemtruong) · [Email](mailto:truongminhkhiemvta@gmail.com)
 
 </details>
+
+---
+
+**Contact:** [tmkhiem.id.vn](https://tmkhiem.id.vn) · [GitHub](https://github.com/khiemtm) · [Facebook](https://www.facebook.com/remyvn.khiemtruong) · [truongminhkhiemvta@gmail.com](mailto:truongminhkhiemvta@gmail.com)
