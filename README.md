@@ -38,7 +38,6 @@ I build **full-stack web platforms**, **applied AI / RAG systems**, **interactiv
 <details>
 <summary>Other tools & hardware experiments</summary>
 
-- **[HCMUE Timetable Planner](https://github.com/khiemtm/hcmue-timetable)** ([Live](https://khiemtm.github.io/hcmue-timetable/)) — Static client-side timetable solver & course scheduler for HCMUE students.
 - **[Competitive Programming](https://github.com/khiemtm/competitive-programming)** — C++ solutions, 28TECH notes, and stress-testing / testcase generator templates.
 - **[QR Copy](https://github.com/khiemtm/copy-qr-code)** ([Live](https://khiemtm.github.io/copy-qr-code/)) — Mobile-first PWA to scan and re-render crisp full-screen QR codes.
 - **[React Vite Starter](https://github.com/khiemtm/react-vite-starter)** — Modular React 18 + Vite 6 + Tailwind CSS template repository.
