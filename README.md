@@ -30,9 +30,9 @@ I build **full-stack web platforms**, **applied AI / RAG systems**, **interactiv
 
 | Project | Highlights | Links |
 | :--- | :--- | :--- |
-| **Port Traffic Simulator** | Single-screen 2D/3D maritime port simulator (React, TypeScript, SVG, Three.js) with hull-polygon collision detection, grounding risk analysis, and virtual ESP32 sensors. | [Source](https://github.com/khiemtm/port-traffic-simulator) · [Live](https://khiemtm.github.io/port-traffic-simulator/) |
-| **Shrimp Smart Ca Mau** | IoT & computer vision web system (Node.js, WebSocket, OpenCV.js, TensorFlow.js MobileNet v2) for automated shrimp grading and cold-chain preservation. | [Source](https://github.com/khiemtm/shrimp-smart-camau) |
-| **Shrimp Sort 3D Simulator** | Interactive 3D virtual operation simulator for AI shrimp sorting machinery with GPS O2/FAO ice transport prediction. | [Source](https://github.com/khiemtm/shrimp-sort-simulator) · [Live](https://khiemtm.github.io/shrimp-sort-simulator/) |
+| **Port Traffic Simulator** | Single-screen 2D/3D maritime port simulator (React, TypeScript, SVG, Three.js) with hull-polygon collision detection, grounding risk analysis, and virtual ESP32 sensors. *(Private repo)* | [Live](https://khiemtm.github.io/port-traffic-simulator/) |
+| **Shrimp Smart Ca Mau** | IoT & computer vision web system (Node.js, WebSocket, OpenCV.js, TensorFlow.js MobileNet v2) for automated shrimp grading and cold-chain preservation. *(Private repo)* | — |
+| **Shrimp Sort 3D Simulator** | Interactive 3D virtual operation simulator for AI shrimp sorting machinery with GPS O2/FAO ice transport prediction. *(Private repo)* | [Live](https://khiemtm.github.io/shrimp-sort-simulator/) |
 | **RAG for Local Education** | Adaptive RAG system for Ca Mau & Bac Lieu local studies with semantic relevance, grade-level, and source-reliability verification (~92% accuracy vs. 76% baseline). **1st Prize** Mekong Delta STEM Day 2026 & **2nd Prize** Ca Mau Science Fair. | [Press](https://giaoducthoidai.vn/hoc-sinh-thiet-ke-he-thong-ho-tro-day-va-hoc-giao-duc-dia-phuong-tren-ai-va-rag-post774975.html) |
 
 <details>
@@ -105,8 +105,8 @@ I build **full-stack web platforms**, **applied AI / RAG systems**, **interactiv
 
 - **[HCMUE Management System](https://github.com/khiemtm/hcmue-management-system)** — полнофункциональная система управления студентами, посещаемостью по NFC/RFID и бронированием аудиторий.
 - **[FIT HCMUE Docs](https://github.com/khiemtm/fit-hcmue-docs)** — образовательный портал на VitePress и архив учебных материалов по 148 дисциплинам FIT HCMUE.
-- **[Port Traffic Simulator](https://github.com/khiemtm/port-traffic-simulator)** — интерактивный 2D/3D-симулятор портового трафика (React, Three.js, виртуальные датчики ESP32).
-- **[Shrimp Smart Ca Mau](https://github.com/khiemtm/shrimp-smart-camau)** & **[3D Simulator](https://github.com/khiemtm/shrimp-sort-simulator)** — IoT-система и 3D-симулятор сортировки креветок с компьютерным зрением (OpenCV.js, TensorFlow.js, YOLO).
+- **Port Traffic Simulator** ([Live](https://khiemtm.github.io/port-traffic-simulator/)) — интерактивный 2D/3D-симулятор портового трафика (React, Three.js, виртуальные датчики ESP32).
+- **Shrimp Smart Ca Mau** & **3D Simulator** ([Live](https://khiemtm.github.io/shrimp-sort-simulator/)) — IoT-система и 3D-симулятор сортировки креветок с компьютерным зрением (OpenCV.js, TensorFlow.js, YOLO).
 - **RAG для краеведческого образования** — система адаптивного поиска по учебным материалам Камау и Бакльеу (~92% точных ответов против 76% у базового RAG; 1-е место на Дне STEM-образования дельты Меконга 2026).
 
 ### Контакты
