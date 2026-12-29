@@ -1,0 +1,116 @@
+{
+  "username": "khiemtm",
+  "shortName": "KHIEM",
+  "fullName": "Truong Minh Khiem",
+  "role": "Full-stack developer building university platforms, NFC/QR systems & AI tools",
+  "location": "Ho Chi Minh City, Vietnam",
+  "photo": "profile/avatar.jpg",
+  "about": [
+    {
+      "date": "today",
+      "message": "Building HCMUE activity, conference & multi-platform NFC/QR platform"
+    },
+    {
+      "date": "this week",
+      "message": "Shipping Rust CLI, PyQt6 desktop & Kotlin Android v2.5.0 clients"
+    },
+    {
+      "date": "last month",
+      "message": "Built 3D AI shrimp-sorting simulator & YOLO detection pipeline"
+    },
+    {
+      "date": "2024",
+      "message": "Started CS journey at HCMUE — C++, web & open-source tooling"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Prisma", "icon": "prisma" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Socket.IO", "icon": "socketdotio" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "hcmue-management-system",
+      "url": "https://github.com/khiemtm/hcmue-management-system",
+      "description": "University activity, conference & multi-platform NFC/QR attendance platform.",
+      "language": "TypeScript",
+      "tags": ["React", "Node.js", "NFC/QR"]
+    },
+    {
+      "name": "shrimp-sort-simulator",
+      "url": "https://github.com/khiemtm/shrimp-sort-simulator",
+      "description": "3D virtual operation simulator for AI shrimp sorting & cold-chain transport.",
+      "language": "JavaScript",
+      "tags": ["3D", "AI", "Simulator"]
+    },
+    {
+      "name": "fit-hcmue-docs",
+      "url": "https://github.com/khiemtm/fit-hcmue-docs",
+      "description": "FIT HCMUE 148-course study archive & documentation hub built with VitePress.",
+      "language": "C++",
+      "tags": ["VitePress", "Docs", "HCMUE"]
+    },
+    {
+      "name": "shrimp-yolo-dataset",
+      "url": "https://github.com/khiemtm/shrimp-yolo-dataset",
+      "description": "Unified single-class YOLO object detection dataset for shrimp sorting.",
+      "language": "Python",
+      "tags": ["YOLO", "Vision", "Dataset"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "handle": "@khiemtm",
+      "url": "https://github.com/khiemtm",
+      "icon": "github"
+    },
+    {
+      "name": "Website",
+      "handle": "tmkhiem.id.vn",
+      "url": "https://tmkhiem.id.vn",
+      "icon": "globe"
+    },
+    {
+      "name": "Facebook",
+      "handle": "remyvn.khiemtruong",
+      "url": "https://www.facebook.com/remyvn.khiemtruong",
+      "icon": "facebook"
+    },
+    {
+      "name": "Email",
+      "handle": "truongminhkhiemvta",
+      "url": "mailto:truongminhkhiemvta@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
