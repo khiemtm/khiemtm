@@ -4,7 +4,7 @@
   "fullName": "Truong Minh Khiem",
   "role": "Full-stack developer building university platforms, NFC/QR systems & AI tools",
   "location": "Ho Chi Minh City, Vietnam",
-  "photo": "profile/avatar.jpg",
+  "photo": "profile/avatar.png",
   "about": [
     {
       "date": "today",
@@ -24,22 +24,70 @@
     }
   ],
   "stack": [
-    { "name": "TypeScript", "icon": "typescript" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "React", "icon": "react" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "Express", "icon": "express" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "Prisma", "icon": "prisma" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
-    { "name": "Python", "icon": "python" },
-    { "name": "Rust", "icon": "rust" },
-    { "name": "Kotlin", "icon": "kotlin" },
-    { "name": "C++", "icon": "cplusplus" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Nginx", "icon": "nginx" },
-    { "name": "Socket.IO", "icon": "socketdotio" },
-    { "name": "Git", "icon": "git" }
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "express"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Prisma",
+      "icon": "prisma"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Nginx",
+      "icon": "nginx"
+    },
+    {
+      "name": "Socket.IO",
+      "icon": "socketdotio"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
   ],
   "projects": [
     {
@@ -47,28 +95,44 @@
       "url": "https://github.com/khiemtm/hcmue-management-system",
       "description": "University activity, conference & multi-platform NFC/QR attendance platform.",
       "language": "TypeScript",
-      "tags": ["React", "Node.js", "NFC/QR"]
+      "tags": [
+        "React",
+        "Node.js",
+        "NFC/QR"
+      ]
     },
     {
       "name": "shrimp-sort-simulator",
       "url": "https://github.com/khiemtm/shrimp-sort-simulator",
       "description": "3D virtual operation simulator for AI shrimp sorting & cold-chain transport.",
       "language": "JavaScript",
-      "tags": ["3D", "AI", "Simulator"]
+      "tags": [
+        "3D",
+        "AI",
+        "Simulator"
+      ]
     },
     {
       "name": "fit-hcmue-docs",
       "url": "https://github.com/khiemtm/fit-hcmue-docs",
       "description": "FIT HCMUE 148-course study archive & documentation hub built with VitePress.",
       "language": "C++",
-      "tags": ["VitePress", "Docs", "HCMUE"]
+      "tags": [
+        "VitePress",
+        "Docs",
+        "HCMUE"
+      ]
     },
     {
       "name": "shrimp-yolo-dataset",
       "url": "https://github.com/khiemtm/shrimp-yolo-dataset",
       "description": "Unified single-class YOLO object detection dataset for shrimp sorting.",
       "language": "Python",
-      "tags": ["YOLO", "Vision", "Dataset"]
+      "tags": [
+        "YOLO",
+        "Vision",
+        "Dataset"
+      ]
     }
   ],
   "links": [
@@ -103,14 +167,26 @@
       "border": "#EAD3CC",
       "text": "#1E0B0C",
       "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
     },
     "dark": {
       "card": "#140A0B",
       "border": "#2E1A1C",
       "text": "#FBF3EC",
       "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
     }
   }
 }
